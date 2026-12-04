@@ -186,6 +186,11 @@ class BaseLayer:
     version: str          # e.g. "甲单"
     color: str
     z: int = 0
+    # Optional explicit public anchor labels for arbitrary tiles, keyed
+    # "ci,cj" (e.g. two different orders both showing a public "确认" button on
+    # different halves of a pedal board).  Empty by default so the historical
+    # title / 前台 / 确认 affordance labels are unchanged.
+    tile_labels: Dict[str, str] = field(default_factory=dict)
 
 
 @dataclass
@@ -219,10 +224,12 @@ class FrameComposer:
         self.privacies: Dict[str, PrivacyLayer] = {}
 
     # -- mutation helpers --------------------------------------------------- #
-    def set_base(self, rid: str, version: str, color: str) -> None:
+    def set_base(self, rid: str, version: str, color: str,
+                 tile_labels: Optional[Dict[str, str]] = None) -> None:
         if rid not in self.regions:
             raise KeyError(f"unknown region {rid!r}")
-        self.base[rid] = BaseLayer(rid, version, valid_color(color))
+        self.base[rid] = BaseLayer(rid, version, valid_color(color),
+                                   tile_labels=dict(tile_labels or {}))
 
     def set_window(self, wid: str, rect: Rect, color: str,
                    label: Optional[str] = None, z: int = 10) -> None:
@@ -236,6 +243,9 @@ class FrameComposer:
     def remove_privacy(self, pid: str) -> None:
         self.privacies.pop(pid, None)
 
+    def remove_window(self, wid: str) -> None:
+        self.windows.pop(wid, None)
+
     # -- resolution --------------------------------------------------------- #
     def _base_tile_content(self, region: Region, ci: int, cj: int) -> Dict:
         base = self.base[region.rid]
@@ -246,6 +256,11 @@ class FrameComposer:
             label = "前台"
         elif region.rid == "R" and (ci, cj) == region.dest_tile():
             label = "确认"
+        # Explicit public anchor labels win (e.g. a second "确认" button of a
+        # different practice order placed on the left half-board).
+        override = base.tile_labels.get(f"{ci},{cj}")
+        if override is not None:
+            label = clean_label(override)
         # every base tile carries the order version it belongs to; the visible
         # version is decided by whole-region consensus, not by whichever label
         # happens to survive.
@@ -698,8 +713,10 @@ def decide(op: Operation, report: Dict, regions: Dict[str, Region],
     l_ver = L["version_seen"]
     seen = {"L": l_ver, "R": (R["version_seen"] if R else None)}
 
-    # (1) intra-region tearing is always a contradiction, for any op kind
-    if len(L.get("versions_visible", [])) > 1:
+    # (1) intra-region tearing is a contradiction for every op that needs the
+    #     region.  A right-only op does not read L at all (mirror of the
+    #     left-only op ignoring R's state).
+    if op.kind in ("left", "cross") and len(L.get("versions_visible", [])) > 1:
         return _result(op, False, "left_view_ambiguous", OUTCOME_VOID, seen)
 
     # ---- left-only operation: only L matters ----------------------------- #
@@ -711,6 +728,22 @@ def decide(op: Operation, report: Dict, regions: Dict[str, Region],
         ld = L.get("dest") or {}
         if not ld.get("base_visible"):
             return _result(op, False, "left_dest_hidden", OUTCOME_WAIT, seen)
+        return _result(op, True, "ok", OUTCOME_AUTHORIZED, seen)
+
+    # ---- right-only operation: only R matters (a second, same-text 确认) --- #
+    if op.kind == "right":
+        if R is None:
+            return _result(op, False, "no_right_region", OUTCOME_WAIT, seen)
+        if len(R.get("versions_visible", [])) > 1:
+            return _result(op, False, "right_view_ambiguous", OUTCOME_VOID, seen)
+        if not R["fully_visible"]:
+            return _result(op, False, _region_reason(R, "right"), OUTCOME_WAIT, seen)
+        r_ver = R["version_seen"]
+        if r_ver is None or r_ver != op.version:
+            return _result(op, False, "version_mismatch", OUTCOME_WAIT, seen)
+        rd = R.get("dest") or {}
+        if not rd.get("base_visible"):
+            return _result(op, False, "right_confirm_hidden", OUTCOME_WAIT, seen)
         return _result(op, True, "ok", OUTCOME_AUTHORIZED, seen)
 
     if op.kind != "cross":
@@ -797,7 +830,8 @@ def forwarder_to_dict(fw: Forwarder) -> Dict:
         "policy": fw.policy,
         "regions": {rid: {"rect": r.rect.to_list(), "tile": r.tile}
                     for rid, r in fw.regions.items()},
-        "base": {rid: {"version": b.version, "color": b.color}
+        "base": {rid: {"version": b.version, "color": b.color,
+                       "tile_labels": dict(getattr(b, "tile_labels", {}) or {})}
                  for rid, b in fw.composer.base.items()},
         "windows": {wid: {"rect": w.rect.to_list(), "color": w.color,
                           "label": w.label, "z": w.z}
@@ -817,7 +851,8 @@ def forwarder_from_dict(d: Dict) -> Forwarder:
                for rid, info in d["regions"].items()}
     fw = Forwarder(regions, policy=d.get("policy", "partitioned"))
     for rid, b in d.get("base", {}).items():
-        fw.composer.set_base(rid, b["version"], b["color"])
+        fw.composer.set_base(rid, b["version"], b["color"],
+                             tile_labels=b.get("tile_labels") or {})
     for wid, w in d.get("windows", {}).items():
         fw.composer.set_window(wid, Rect(*w["rect"]), w["color"],
                                w.get("label"), w.get("z", 10))

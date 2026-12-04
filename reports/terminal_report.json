@@ -1,0 +1,2431 @@
+{
+  "tick": 2,
+  "regions": {
+    "L": {
+      "fully_visible": true,
+      "version_seen": "v20261204",
+      "versions_visible": [
+        "v20261204"
+      ],
+      "redactions": 0,
+      "missing": 0,
+      "stale": 0,
+      "dest": {
+        "tile": [
+          5,
+          0
+        ],
+        "present": true,
+        "source": "base",
+        "ver": "v20261204",
+        "label": "确认",
+        "status": "fresh",
+        "base_visible": true
+      },
+      "tiles": [
+        {
+          "tile": [
+            0,
+            0
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": "v20261204",
+          "ver": "v20261204",
+          "hash": "ec6e48acef69",
+          "tick": 2
+        },
+        {
+          "tile": [
+            1,
+            0
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "9a18bb7f78a6",
+          "tick": 2
+        },
+        {
+          "tile": [
+            2,
+            0
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "4c295e5ba14b",
+          "tick": 2
+        },
+        {
+          "tile": [
+            3,
+            0
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "ae2e041bbd56",
+          "tick": 2
+        },
+        {
+          "tile": [
+            4,
+            0
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "6654d8276202",
+          "tick": 2
+        },
+        {
+          "tile": [
+            5,
+            0
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": "确认",
+          "ver": "v20261204",
+          "hash": "f1ba3d31d0d8",
+          "tick": 2
+        },
+        {
+          "tile": [
+            0,
+            1
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": "方位L1",
+          "ver": "v20261204",
+          "hash": "a69940e1aabd",
+          "tick": 2
+        },
+        {
+          "tile": [
+            1,
+            1
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "74d6ba10d6ef",
+          "tick": 2
+        },
+        {
+          "tile": [
+            2,
+            1
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "ac5c11f59cf4",
+          "tick": 2
+        },
+        {
+          "tile": [
+            3,
+            1
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "1cd2bae62069",
+          "tick": 2
+        },
+        {
+          "tile": [
+            4,
+            1
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": "方位L2",
+          "ver": "v20261204",
+          "hash": "05e9787299ec",
+          "tick": 2
+        },
+        {
+          "tile": [
+            5,
+            1
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "2e8f6905f944",
+          "tick": 2
+        },
+        {
+          "tile": [
+            0,
+            2
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "35f3552fd176",
+          "tick": 2
+        },
+        {
+          "tile": [
+            1,
+            2
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "6cb92ac89178",
+          "tick": 2
+        },
+        {
+          "tile": [
+            2,
+            2
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "28d46194b6ff",
+          "tick": 2
+        },
+        {
+          "tile": [
+            3,
+            2
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "df9bc7552f0f",
+          "tick": 2
+        },
+        {
+          "tile": [
+            4,
+            2
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "83f3a969a31d",
+          "tick": 2
+        },
+        {
+          "tile": [
+            5,
+            2
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "de1068bbccfb",
+          "tick": 2
+        },
+        {
+          "tile": [
+            0,
+            3
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": "方位L角",
+          "ver": "v20261204",
+          "hash": "20643a30cca2",
+          "tick": 2
+        },
+        {
+          "tile": [
+            1,
+            3
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "9a2fac624734",
+          "tick": 2
+        },
+        {
+          "tile": [
+            2,
+            3
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": "方位L3",
+          "ver": "v20261204",
+          "hash": "9201abf34993",
+          "tick": 2
+        },
+        {
+          "tile": [
+            3,
+            3
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "8a7e0e4cf6ee",
+          "tick": 2
+        },
+        {
+          "tile": [
+            4,
+            3
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "99891cac8201",
+          "tick": 2
+        },
+        {
+          "tile": [
+            5,
+            3
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "535d90c5f9db",
+          "tick": 2
+        }
+      ]
+    },
+    "R": {
+      "fully_visible": true,
+      "version_seen": "v20261204",
+      "versions_visible": [
+        "v20261204"
+      ],
+      "redactions": 0,
+      "missing": 0,
+      "stale": 0,
+      "dest": {
+        "tile": [
+          5,
+          3
+        ],
+        "present": true,
+        "source": "base",
+        "ver": "v20261204",
+        "label": "确认",
+        "status": "fresh",
+        "base_visible": true
+      },
+      "tiles": [
+        {
+          "tile": [
+            0,
+            0
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": "v20261204",
+          "ver": "v20261204",
+          "hash": "9e0b4fe80333",
+          "tick": 2
+        },
+        {
+          "tile": [
+            1,
+            0
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "195d5281e5b4",
+          "tick": 2
+        },
+        {
+          "tile": [
+            2,
+            0
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "e185b37168fc",
+          "tick": 2
+        },
+        {
+          "tile": [
+            3,
+            0
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "4a1255c5578e",
+          "tick": 2
+        },
+        {
+          "tile": [
+            4,
+            0
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "4fada7094dac",
+          "tick": 2
+        },
+        {
+          "tile": [
+            5,
+            0
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "e56c25bbc343",
+          "tick": 2
+        },
+        {
+          "tile": [
+            0,
+            1
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": "方位R1",
+          "ver": "v20261204",
+          "hash": "ddbbf4dfa83a",
+          "tick": 2
+        },
+        {
+          "tile": [
+            1,
+            1
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "573a0983bc22",
+          "tick": 2
+        },
+        {
+          "tile": [
+            2,
+            1
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "36be46467690",
+          "tick": 2
+        },
+        {
+          "tile": [
+            3,
+            1
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "40ad33154c24",
+          "tick": 2
+        },
+        {
+          "tile": [
+            4,
+            1
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": "方位R2",
+          "ver": "v20261204",
+          "hash": "3b1fcb7ce588",
+          "tick": 2
+        },
+        {
+          "tile": [
+            5,
+            1
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "8b8114586ab2",
+          "tick": 2
+        },
+        {
+          "tile": [
+            0,
+            2
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "923a13ad3b6a",
+          "tick": 2
+        },
+        {
+          "tile": [
+            1,
+            2
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "a7500e2e7fb6",
+          "tick": 2
+        },
+        {
+          "tile": [
+            2,
+            2
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "64c070ae7d1e",
+          "tick": 2
+        },
+        {
+          "tile": [
+            3,
+            2
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "9d3b974bc418",
+          "tick": 2
+        },
+        {
+          "tile": [
+            4,
+            2
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "e2313486259f",
+          "tick": 2
+        },
+        {
+          "tile": [
+            5,
+            2
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "0147a491f2ed",
+          "tick": 2
+        },
+        {
+          "tile": [
+            0,
+            3
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "ec152361f5cd",
+          "tick": 2
+        },
+        {
+          "tile": [
+            1,
+            3
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "67fdfa7ee28f",
+          "tick": 2
+        },
+        {
+          "tile": [
+            2,
+            3
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": "方位R3",
+          "ver": "v20261204",
+          "hash": "04906a85d589",
+          "tick": 2
+        },
+        {
+          "tile": [
+            3,
+            3
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "78961d3d4a8b",
+          "tick": 2
+        },
+        {
+          "tile": [
+            4,
+            3
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": null,
+          "ver": "v20261204",
+          "hash": "fb5126e2c8d2",
+          "tick": 2
+        },
+        {
+          "tile": [
+            5,
+            3
+          ],
+          "status": "fresh",
+          "source": "base",
+          "color": "#e8eef7",
+          "label": "确认",
+          "ver": "v20261204",
+          "hash": "0c09b9839b1f",
+          "tick": 2
+        }
+      ]
+    }
+  },
+  "tiles": {
+    "L/0/0": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": "v20261204",
+      "ver": "v20261204",
+      "hash": "ec6e48acef69",
+      "tick": 2
+    },
+    "L/1/0": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "9a18bb7f78a6",
+      "tick": 2
+    },
+    "L/2/0": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "4c295e5ba14b",
+      "tick": 2
+    },
+    "L/3/0": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "ae2e041bbd56",
+      "tick": 2
+    },
+    "L/4/0": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "6654d8276202",
+      "tick": 2
+    },
+    "L/5/0": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": "确认",
+      "ver": "v20261204",
+      "hash": "f1ba3d31d0d8",
+      "tick": 2
+    },
+    "L/0/1": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": "方位L1",
+      "ver": "v20261204",
+      "hash": "a69940e1aabd",
+      "tick": 2
+    },
+    "L/1/1": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "74d6ba10d6ef",
+      "tick": 2
+    },
+    "L/2/1": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "ac5c11f59cf4",
+      "tick": 2
+    },
+    "L/3/1": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "1cd2bae62069",
+      "tick": 2
+    },
+    "L/4/1": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": "方位L2",
+      "ver": "v20261204",
+      "hash": "05e9787299ec",
+      "tick": 2
+    },
+    "L/5/1": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "2e8f6905f944",
+      "tick": 2
+    },
+    "L/0/2": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "35f3552fd176",
+      "tick": 2
+    },
+    "L/1/2": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "6cb92ac89178",
+      "tick": 2
+    },
+    "L/2/2": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "28d46194b6ff",
+      "tick": 2
+    },
+    "L/3/2": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "df9bc7552f0f",
+      "tick": 2
+    },
+    "L/4/2": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "83f3a969a31d",
+      "tick": 2
+    },
+    "L/5/2": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "de1068bbccfb",
+      "tick": 2
+    },
+    "L/1/3": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "9a2fac624734",
+      "tick": 2
+    },
+    "L/2/3": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": "方位L3",
+      "ver": "v20261204",
+      "hash": "9201abf34993",
+      "tick": 2
+    },
+    "L/3/3": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "8a7e0e4cf6ee",
+      "tick": 2
+    },
+    "L/4/3": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "99891cac8201",
+      "tick": 2
+    },
+    "L/5/3": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "535d90c5f9db",
+      "tick": 2
+    },
+    "R/0/0": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": "v20261204",
+      "ver": "v20261204",
+      "hash": "9e0b4fe80333",
+      "tick": 2
+    },
+    "R/1/0": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "195d5281e5b4",
+      "tick": 2
+    },
+    "R/2/0": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "e185b37168fc",
+      "tick": 2
+    },
+    "R/3/0": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "4a1255c5578e",
+      "tick": 2
+    },
+    "R/4/0": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "4fada7094dac",
+      "tick": 2
+    },
+    "R/5/0": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "e56c25bbc343",
+      "tick": 2
+    },
+    "R/0/1": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": "方位R1",
+      "ver": "v20261204",
+      "hash": "ddbbf4dfa83a",
+      "tick": 2
+    },
+    "R/1/1": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "573a0983bc22",
+      "tick": 2
+    },
+    "R/2/1": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "36be46467690",
+      "tick": 2
+    },
+    "R/3/1": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "40ad33154c24",
+      "tick": 2
+    },
+    "R/4/1": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": "方位R2",
+      "ver": "v20261204",
+      "hash": "3b1fcb7ce588",
+      "tick": 2
+    },
+    "R/5/1": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "8b8114586ab2",
+      "tick": 2
+    },
+    "R/0/2": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "923a13ad3b6a",
+      "tick": 2
+    },
+    "R/1/2": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "a7500e2e7fb6",
+      "tick": 2
+    },
+    "R/2/2": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "64c070ae7d1e",
+      "tick": 2
+    },
+    "R/3/2": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "9d3b974bc418",
+      "tick": 2
+    },
+    "R/4/2": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "e2313486259f",
+      "tick": 2
+    },
+    "R/5/2": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "0147a491f2ed",
+      "tick": 2
+    },
+    "R/0/3": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "ec152361f5cd",
+      "tick": 2
+    },
+    "R/1/3": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "67fdfa7ee28f",
+      "tick": 2
+    },
+    "R/2/3": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": "方位R3",
+      "ver": "v20261204",
+      "hash": "04906a85d589",
+      "tick": 2
+    },
+    "R/3/3": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "78961d3d4a8b",
+      "tick": 2
+    },
+    "R/4/3": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": null,
+      "ver": "v20261204",
+      "hash": "fb5126e2c8d2",
+      "tick": 2
+    },
+    "R/5/3": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": "确认",
+      "ver": "v20261204",
+      "hash": "0c09b9839b1f",
+      "tick": 2
+    },
+    "L/0/3": {
+      "source": "base",
+      "color": "#e8eef7",
+      "label": "方位L角",
+      "ver": "v20261204",
+      "hash": "20643a30cca2",
+      "tick": 2
+    }
+  },
+  "calibration_records": [
+    {
+      "record_id": "CAL-PB-2133-HL-FULL",
+      "board_id": "PB-2133",
+      "hinge": "HL",
+      "regime": "full",
+      "bench_id": "BENCH-FULL",
+      "slot_id": "SLOT-FULL-01",
+      "screen_version": "v20261204",
+      "scenario_time": "2026-12-04T08:59:00+08:00",
+      "seq": 1,
+      "status": "valid",
+      "detail": "3 valid marker pairs, affine fit residual 0.0000 px",
+      "valid_marker_pairs": 3,
+      "residual_max_px": 5.684341886080802e-14,
+      "affine": {
+        "a": 0.42857142857142844,
+        "b": 0.0,
+        "c": 98.5714285714286,
+        "d": 2.7755575615628914e-17,
+        "e": 0.3529411764705882,
+        "f": 166.47058823529412
+      },
+      "pairs": [
+        {
+          "pair_id": "CAL-L-M1",
+          "hinge": "HL",
+          "role": "marker",
+          "pedal": [
+            120.0,
+            180.0
+          ],
+          "term": [
+            150.0,
+            230.0
+          ],
+          "rid": "L",
+          "tile": [
+            0,
+            1
+          ],
+          "expected_label": "方位L1",
+          "screen_version": "v20261204",
+          "note": "current public orientation marker L1"
+        },
+        {
+          "pair_id": "CAL-L-M2",
+          "hinge": "HL",
+          "role": "marker",
+          "pedal": [
+            680.0,
+            180.0
+          ],
+          "term": [
+            390.0,
+            230.0
+          ],
+          "rid": "L",
+          "tile": [
+            4,
+            1
+          ],
+          "expected_label": "方位L2",
+          "screen_version": "v20261204",
+          "note": "current public orientation marker L2"
+        },
+        {
+          "pair_id": "CAL-L-M3",
+          "hinge": "HL",
+          "role": "marker",
+          "pedal": [
+            400.0,
+            520.0
+          ],
+          "term": [
+            270.0,
+            350.0
+          ],
+          "rid": "L",
+          "tile": [
+            2,
+            3
+          ],
+          "expected_label": "方位L3",
+          "screen_version": "v20261204",
+          "note": "current public orientation marker L3"
+        },
+        {
+          "pair_id": "CAL-L-BTN",
+          "hinge": "HL",
+          "role": "button",
+          "pedal": [
+            820.0000000000001,
+            9.999999999999943
+          ],
+          "term": [
+            450.0,
+            170.0
+          ],
+          "rid": "L",
+          "tile": [
+            5,
+            0
+          ],
+          "expected_label": "确认",
+          "screen_version": "v20261204",
+          "note": "simulated-pedal landing paired with the visible 确认 base target"
+        },
+        {
+          "pair_id": "CAL-L-CORNER",
+          "hinge": "HL",
+          "role": "corner",
+          "pedal": [
+            120.0,
+            520.0
+          ],
+          "term": [
+            150.0,
+            350.0
+          ],
+          "rid": "L",
+          "tile": [
+            0,
+            3
+          ],
+          "expected_label": "方位L角",
+          "screen_version": "v20261204",
+          "note": "synthetic corner whose delivery is pending at calibration"
+        },
+        {
+          "pair_id": "CAL-L-LEG1",
+          "hinge": "HL",
+          "role": "legacy",
+          "pedal": [
+            10.0,
+            10.0
+          ],
+          "term": [
+            150.0,
+            230.0
+          ],
+          "rid": "L",
+          "tile": [
+            0,
+            1
+          ],
+          "expected_label": "方位L1",
+          "screen_version": "v20260901",
+          "note": "legal rotation record from old screen version v20260901"
+        },
+        {
+          "pair_id": "CAL-L-LEG2",
+          "hinge": "HL",
+          "role": "legacy",
+          "pedal": [
+            700.0,
+            600.0
+          ],
+          "term": [
+            270.0,
+            350.0
+          ],
+          "rid": "L",
+          "tile": [
+            2,
+            3
+          ],
+          "expected_label": "方位L3",
+          "screen_version": "v20260901",
+          "note": "legal rotation record from old screen version v20260901"
+        }
+      ],
+      "verdicts": [
+        {
+          "pair_id": "CAL-L-M1",
+          "accepted": true,
+          "reason": "ok",
+          "observed": {
+            "ref": "L/0/1",
+            "source": "base",
+            "label": "方位L1",
+            "ver": "v20261204",
+            "status": null
+          }
+        },
+        {
+          "pair_id": "CAL-L-M2",
+          "accepted": true,
+          "reason": "ok",
+          "observed": {
+            "ref": "L/4/1",
+            "source": "base",
+            "label": "方位L2",
+            "ver": "v20261204",
+            "status": null
+          }
+        },
+        {
+          "pair_id": "CAL-L-M3",
+          "accepted": true,
+          "reason": "ok",
+          "observed": {
+            "ref": "L/2/3",
+            "source": "base",
+            "label": "方位L3",
+            "ver": "v20261204",
+            "status": null
+          }
+        },
+        {
+          "pair_id": "CAL-L-BTN",
+          "accepted": true,
+          "reason": "ok",
+          "observed": {
+            "ref": "L/5/0",
+            "source": "base",
+            "label": "确认",
+            "ver": "v20261204",
+            "status": null
+          }
+        },
+        {
+          "pair_id": "CAL-L-CORNER",
+          "accepted": false,
+          "reason": "corner_not_delivered",
+          "observed": {
+            "ref": "L/0/3",
+            "note": "terminal has no delivered tile"
+          }
+        },
+        {
+          "pair_id": "CAL-L-LEG1",
+          "accepted": false,
+          "reason": "stale_version_pair",
+          "observed": {
+            "ref": "L/0/1",
+            "source": "base",
+            "label": "方位L1",
+            "ver": "v20261204",
+            "status": null
+          }
+        },
+        {
+          "pair_id": "CAL-L-LEG2",
+          "accepted": false,
+          "reason": "stale_version_pair",
+          "observed": {
+            "ref": "L/2/3",
+            "source": "base",
+            "label": "方位L3",
+            "ver": "v20261204",
+            "status": null
+          }
+        }
+      ]
+    },
+    {
+      "record_id": "CAL-PB-2133-HR-FULL",
+      "board_id": "PB-2133",
+      "hinge": "HR",
+      "regime": "full",
+      "bench_id": "BENCH-FULL",
+      "slot_id": "SLOT-FULL-01",
+      "screen_version": "v20261204",
+      "scenario_time": "2026-12-04T08:59:00+08:00",
+      "seq": 2,
+      "status": "valid",
+      "detail": "3 valid marker pairs, affine fit residual 0.0000 px",
+      "valid_marker_pairs": 3,
+      "residual_max_px": 1.1368683772161603e-13,
+      "affine": {
+        "a": 0.4285714285714286,
+        "b": -1.6653345369377348e-16,
+        "c": 510.0,
+        "d": 0.018108651911468848,
+        "e": 0.3380281690140845,
+        "f": 159.85915492957744
+      },
+      "pairs": [
+        {
+          "pair_id": "CAL-R-M1",
+          "hinge": "HR",
+          "role": "marker",
+          "pedal": [
+            140.0,
+            200.0
+          ],
+          "term": [
+            570.0,
+            230.0
+          ],
+          "rid": "R",
+          "tile": [
+            0,
+            1
+          ],
+          "expected_label": "方位R1",
+          "screen_version": "v20261204",
+          "note": "current public orientation marker R1"
+        },
+        {
+          "pair_id": "CAL-R-M2",
+          "hinge": "HR",
+          "role": "marker",
+          "pedal": [
+            700.0,
+            170.0
+          ],
+          "term": [
+            810.0,
+            230.0
+          ],
+          "rid": "R",
+          "tile": [
+            4,
+            1
+          ],
+          "expected_label": "方位R2",
+          "screen_version": "v20261204",
+          "note": "current public orientation marker R2"
+        },
+        {
+          "pair_id": "CAL-R-M3",
+          "hinge": "HR",
+          "role": "marker",
+          "pedal": [
+            420.0,
+            540.0
+          ],
+          "term": [
+            690.0,
+            350.0
+          ],
+          "rid": "R",
+          "tile": [
+            2,
+            3
+          ],
+          "expected_label": "方位R3",
+          "screen_version": "v20261204",
+          "note": "current public orientation marker R3"
+        },
+        {
+          "pair_id": "CAL-R-BTN",
+          "hinge": "HR",
+          "role": "button",
+          "pedal": [
+            840.0000000000002,
+            517.5
+          ],
+          "term": [
+            870.0,
+            350.0
+          ],
+          "rid": "R",
+          "tile": [
+            5,
+            3
+          ],
+          "expected_label": "确认",
+          "screen_version": "v20261204",
+          "note": "simulated-pedal landing paired with the visible 确认 base target"
+        },
+        {
+          "pair_id": "CAL-R-LEG1",
+          "hinge": "HR",
+          "role": "legacy",
+          "pedal": [
+            10.0,
+            10.0
+          ],
+          "term": [
+            570.0,
+            230.0
+          ],
+          "rid": "R",
+          "tile": [
+            0,
+            1
+          ],
+          "expected_label": "方位R1",
+          "screen_version": "v20260901",
+          "note": "legal rotation record from old screen version v20260901"
+        },
+        {
+          "pair_id": "CAL-R-LEG2",
+          "hinge": "HR",
+          "role": "legacy",
+          "pedal": [
+            700.0,
+            600.0
+          ],
+          "term": [
+            690.0,
+            350.0
+          ],
+          "rid": "R",
+          "tile": [
+            2,
+            3
+          ],
+          "expected_label": "方位R3",
+          "screen_version": "v20260901",
+          "note": "legal rotation record from old screen version v20260901"
+        }
+      ],
+      "verdicts": [
+        {
+          "pair_id": "CAL-R-M1",
+          "accepted": true,
+          "reason": "ok",
+          "observed": {
+            "ref": "R/0/1",
+            "source": "base",
+            "label": "方位R1",
+            "ver": "v20261204",
+            "status": null
+          }
+        },
+        {
+          "pair_id": "CAL-R-M2",
+          "accepted": true,
+          "reason": "ok",
+          "observed": {
+            "ref": "R/4/1",
+            "source": "base",
+            "label": "方位R2",
+            "ver": "v20261204",
+            "status": null
+          }
+        },
+        {
+          "pair_id": "CAL-R-M3",
+          "accepted": true,
+          "reason": "ok",
+          "observed": {
+            "ref": "R/2/3",
+            "source": "base",
+            "label": "方位R3",
+            "ver": "v20261204",
+            "status": null
+          }
+        },
+        {
+          "pair_id": "CAL-R-BTN",
+          "accepted": true,
+          "reason": "ok",
+          "observed": {
+            "ref": "R/5/3",
+            "source": "base",
+            "label": "确认",
+            "ver": "v20261204",
+            "status": null
+          }
+        },
+        {
+          "pair_id": "CAL-R-LEG1",
+          "accepted": false,
+          "reason": "stale_version_pair",
+          "observed": {
+            "ref": "R/0/1",
+            "source": "base",
+            "label": "方位R1",
+            "ver": "v20261204",
+            "status": null
+          }
+        },
+        {
+          "pair_id": "CAL-R-LEG2",
+          "accepted": false,
+          "reason": "stale_version_pair",
+          "observed": {
+            "ref": "R/2/3",
+            "source": "base",
+            "label": "方位R3",
+            "ver": "v20261204",
+            "status": null
+          }
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "binding_id": "BND-VIS-L",
+      "board_id": "PB-2133",
+      "hinge": "HL",
+      "order_id": "VIS-L-01",
+      "principal_id": "V-VIS-01",
+      "button_label": "确认",
+      "rid": "L",
+      "tile": [
+        5,
+        0
+      ],
+      "target_rect": [
+        420,
+        140,
+        60,
+        60
+      ],
+      "pedal_landing": [
+        820.0000000000001,
+        9.999999999999943
+      ],
+      "mapped_xy": [
+        450.0,
+        170.0
+      ],
+      "footprint_half_px": 12.0,
+      "record_id": "CAL-PB-2133-HL-FULL",
+      "screen_version": "v20261204",
+      "status": "bound",
+      "grazed_obstacles": [],
+      "footprint_contained": true,
+      "reasons": [],
+      "evidence_tick": 2
+    },
+    {
+      "binding_id": "BND-VIS-R",
+      "board_id": "PB-2133",
+      "hinge": "HR",
+      "order_id": "VIS-R-01",
+      "principal_id": "V-VIS-01",
+      "button_label": "确认",
+      "rid": "R",
+      "tile": [
+        5,
+        3
+      ],
+      "target_rect": [
+        840,
+        320,
+        60,
+        60
+      ],
+      "pedal_landing": [
+        840.0000000000002,
+        517.5
+      ],
+      "mapped_xy": [
+        870.0,
+        350.0
+      ],
+      "footprint_half_px": 12.0,
+      "record_id": "CAL-PB-2133-HR-FULL",
+      "screen_version": "v20261204",
+      "status": "bound",
+      "grazed_obstacles": [],
+      "footprint_contained": true,
+      "reasons": [],
+      "evidence_tick": 2
+    },
+    {
+      "binding_id": "BND-NORM-L",
+      "board_id": "PB-2133",
+      "hinge": "HL",
+      "order_id": "NORM-L-01",
+      "principal_id": "V-VIS-01",
+      "button_label": "确认",
+      "rid": "L",
+      "tile": [
+        5,
+        0
+      ],
+      "target_rect": [
+        420,
+        140,
+        60,
+        60
+      ],
+      "pedal_landing": [
+        820.0000000000001,
+        9.999999999999943
+      ],
+      "mapped_xy": [
+        450.0,
+        170.0
+      ],
+      "footprint_half_px": 12.0,
+      "record_id": "CAL-PB-2133-HL-FULL",
+      "screen_version": "v20261204",
+      "status": "bound",
+      "grazed_obstacles": [],
+      "footprint_contained": true,
+      "reasons": [],
+      "evidence_tick": 2
+    }
+  ],
+  "calibration_slot_ledger": {
+    "full_slot_id": "SLOT-FULL-01",
+    "full_bench_id": "BENCH-FULL",
+    "quick_bench_id": "BENCH-QK-HALF",
+    "full_slot_holder": {
+      "slot_id": "SLOT-FULL-01",
+      "bench_id": "BENCH-FULL",
+      "board_id": "PB-2133",
+      "group_id": "visitor-demo:V-VIS-01",
+      "scenario_time": "2026-12-04T08:54:00+08:00",
+      "regime": "full",
+      "outcome": "booked"
+    },
+    "bookings": [
+      {
+        "slot_id": "SLOT-FULL-01",
+        "bench_id": "BENCH-FULL",
+        "board_id": "PB-2133",
+        "group_id": "visitor-demo:V-VIS-01",
+        "scenario_time": "2026-12-04T08:54:00+08:00",
+        "regime": "full",
+        "outcome": "booked"
+      },
+      {
+        "slot_id": "SLOT-FULL-01",
+        "bench_id": "BENCH-FULL",
+        "board_id": "PB-KIDS-07",
+        "group_id": "KIDS-G1",
+        "scenario_time": "2026-12-04T08:59:00+08:00",
+        "regime": "full",
+        "outcome": "rejected_slot_consumed"
+      }
+    ]
+  },
+  "center_assist_probe": {
+    "halves": {
+      "HL": {
+        "neutral_pedal_point": [
+          400.0,
+          180.0
+        ],
+        "mapped_terminal_xy": [
+          270.0,
+          230.0
+        ],
+        "mapped_tile": [
+          2,
+          1
+        ],
+        "footprint_half_px": 12.0,
+        "grazed_obstacles": [],
+        "neutral_tile_has_public_button": false,
+        "other_confirm": {
+          "rid": "R",
+          "tile": [
+            5,
+            3
+          ],
+          "rect": [
+            840,
+            320,
+            60,
+            60
+          ]
+        },
+        "footprint_gap_to_other_confirm_px": [
+          558.0,
+          78.0
+        ],
+        "would_touch_other_confirm": false
+      },
+      "HR": {
+        "neutral_pedal_point": [
+          420.0,
+          185.0
+        ],
+        "mapped_terminal_xy": [
+          690.0,
+          230.0
+        ],
+        "mapped_tile": [
+          2,
+          1
+        ],
+        "footprint_half_px": 12.0,
+        "grazed_obstacles": [],
+        "neutral_tile_has_public_button": false,
+        "other_confirm": {
+          "rid": "L",
+          "tile": [
+            5,
+            0
+          ],
+          "rect": [
+            420,
+            140,
+            60,
+            60
+          ]
+        },
+        "footprint_gap_to_other_confirm_px": [
+          198.0,
+          18.0
+        ],
+        "would_touch_other_confirm": false
+      }
+    },
+    "cross_hits": [],
+    "legacy_rotation_counterfactual": {
+      "record": "ROT-LEGACY-2026091",
+      "screen_version": "v20260901",
+      "affine": {
+        "a": 0.0,
+        "b": -0.5,
+        "c": 960.0,
+        "d": 0.5,
+        "e": 0.0,
+        "f": 150.0
+      },
+      "left_neutral_under_legacy_map": [
+        870.0,
+        350.0
+      ],
+      "legacy_footprint_grazes_R_confirm": true,
+      "not_used_for_binding": true,
+      "note": "旧合法旋转记录只作审计反事实；旧版标/旧变换不能给新单证明"
+    },
+    "headline_answer": "NO: under the current same-version per-hinge calibration the pedal return-to-center point maps to a plain neutral home tile; its uncertainty footprint grazes no mask and no other target and stays far from the other order's same-text 确认 cell. The assist key at center therefore cannot trigger the other order's confirm; any ambiguous/grazing mapping is fail-closed and never bound."
+  },
+  "assist_seat_audit": {
+    "consents": {
+      "KIDS-G1|SES-KIDS-AM-20261204": {
+        "principal_id": "KIDS-G1",
+        "session_id": "SES-KIDS-AM-20261204",
+        "proxy_allowed": true,
+        "granted_at": "2026-12-04T08:59:00+08:00",
+        "scope": "session",
+        "revoked_at": null,
+        "revoke_reason": null
+      },
+      "V-VIS-01|SES-AM-20261204": {
+        "principal_id": "V-VIS-01",
+        "session_id": "SES-AM-20261204",
+        "proxy_allowed": true,
+        "granted_at": "2026-12-04T08:59:00+08:00",
+        "scope": "session",
+        "revoked_at": null,
+        "revoke_reason": null
+      }
+    },
+    "board_usage": {
+      "PB-KIDS-07": {
+        "board_id": "PB-KIDS-07",
+        "current_holder": "KIDS-G1",
+        "in_use": true,
+        "since": "2026-12-04T08:59:00+08:00",
+        "handovers": []
+      },
+      "PB-2133": {
+        "board_id": "PB-2133",
+        "current_holder": "V-NEXT-02",
+        "in_use": true,
+        "since": "2026-12-04T09:11:45+08:00",
+        "handovers": [
+          {
+            "at": "2026-12-04T09:11:45+08:00",
+            "from": "V-VIS-01",
+            "to": "V-NEXT-02",
+            "reason": "visitor_demo_session_ended_board_reassigned"
+          }
+        ]
+      }
+    },
+    "one_shot_permissions": {
+      "VIS-L-01": {
+        "order_id": "VIS-L-01",
+        "token": "OS-b842b59f3bfe",
+        "used": true,
+        "used_at": "2026-12-04T09:00:45+08:00",
+        "receipt_id": "RCP-0001-VIS-L-01"
+      },
+      "VIS-R-01": {
+        "order_id": "VIS-R-01",
+        "token": "OS-63c5d54e31a0",
+        "used": true,
+        "used_at": "2026-12-04T09:01:30+08:00",
+        "receipt_id": "RCP-0002-VIS-R-01"
+      },
+      "NORM-L-01": {
+        "order_id": "NORM-L-01",
+        "token": "OS-b3fb04bf4c15",
+        "used": true,
+        "used_at": "2026-12-04T09:02:15+08:00",
+        "receipt_id": "RCP-0003-NORM-L-01"
+      },
+      "KIDS-PRAC-01": {
+        "order_id": "KIDS-PRAC-01",
+        "token": "OS-566d22b7b7ad",
+        "used": false,
+        "used_at": null,
+        "receipt_id": null
+      },
+      "OLD-LEFT-PENDING": {
+        "order_id": "OLD-LEFT-PENDING",
+        "token": "OS-f579f4a601d0",
+        "used": false,
+        "used_at": null,
+        "receipt_id": null
+      }
+    },
+    "receipts": [
+      {
+        "receipt_id": "RCP-0001-VIS-L-01",
+        "order_id": "VIS-L-01",
+        "board_id": "PB-2133",
+        "principal_id": "V-VIS-01",
+        "actor_id": "AID-01",
+        "session_id": "SES-AM-20261204",
+        "screen_version": "v20261204",
+        "hinge": "HL",
+        "binding_id": "BND-VIS-L",
+        "one_shot_token": "OS-b842b59f3bfe",
+        "scenario_time": "2026-12-04T09:00:45+08:00",
+        "wall_time": "2026-12-04T02:08:55+00:00",
+        "engine_tick": 2,
+        "pedal_point": [
+          820.0000000000001,
+          9.999999999999943
+        ],
+        "terminal_xy": [
+          450.0,
+          170.0
+        ],
+        "rid": "L",
+        "tile": [
+          5,
+          0
+        ],
+        "click": {
+          "accepted": true,
+          "region": "L",
+          "tile": [
+            5,
+            0
+          ],
+          "source": "base",
+          "color": "#e8eef7",
+          "label": "确认",
+          "version_seen": "v20261204"
+        },
+        "decision": {
+          "oid": "VIS-L-01",
+          "kind": "left",
+          "version": "v20261204",
+          "authorized": true,
+          "outcome": "authorized",
+          "reason": "ok",
+          "seen_versions": {
+            "L": "v20261204",
+            "R": "v20261204"
+          }
+        },
+        "seq": 1
+      },
+      {
+        "receipt_id": "RCP-0002-VIS-R-01",
+        "order_id": "VIS-R-01",
+        "board_id": "PB-2133",
+        "principal_id": "V-VIS-01",
+        "actor_id": "AID-01",
+        "session_id": "SES-AM-20261204",
+        "screen_version": "v20261204",
+        "hinge": "HR",
+        "binding_id": "BND-VIS-R",
+        "one_shot_token": "OS-63c5d54e31a0",
+        "scenario_time": "2026-12-04T09:01:30+08:00",
+        "wall_time": "2026-12-04T02:08:55+00:00",
+        "engine_tick": 2,
+        "pedal_point": [
+          840.0000000000002,
+          517.5
+        ],
+        "terminal_xy": [
+          870.0,
+          350.0
+        ],
+        "rid": "R",
+        "tile": [
+          5,
+          3
+        ],
+        "click": {
+          "accepted": true,
+          "region": "R",
+          "tile": [
+            5,
+            3
+          ],
+          "source": "base",
+          "color": "#e8eef7",
+          "label": "确认",
+          "version_seen": "v20261204"
+        },
+        "decision": {
+          "oid": "VIS-R-01",
+          "kind": "right",
+          "version": "v20261204",
+          "authorized": true,
+          "outcome": "authorized",
+          "reason": "ok",
+          "seen_versions": {
+            "L": "v20261204",
+            "R": "v20261204"
+          }
+        },
+        "seq": 2
+      },
+      {
+        "receipt_id": "RCP-0003-NORM-L-01",
+        "order_id": "NORM-L-01",
+        "board_id": "PB-2133",
+        "principal_id": "V-VIS-01",
+        "actor_id": "AID-01",
+        "session_id": "SES-AM-20261204",
+        "screen_version": "v20261204",
+        "hinge": "HL",
+        "binding_id": "BND-NORM-L",
+        "one_shot_token": "OS-b3fb04bf4c15",
+        "scenario_time": "2026-12-04T09:02:15+08:00",
+        "wall_time": "2026-12-04T02:08:55+00:00",
+        "engine_tick": 2,
+        "pedal_point": [
+          820.0000000000001,
+          9.999999999999943
+        ],
+        "terminal_xy": [
+          450.0,
+          170.0
+        ],
+        "rid": "L",
+        "tile": [
+          5,
+          0
+        ],
+        "click": {
+          "accepted": true,
+          "region": "L",
+          "tile": [
+            5,
+            0
+          ],
+          "source": "base",
+          "color": "#e8eef7",
+          "label": "确认",
+          "version_seen": "v20261204"
+        },
+        "decision": {
+          "oid": "NORM-L-01",
+          "kind": "left",
+          "version": "v20261204",
+          "authorized": true,
+          "outcome": "authorized",
+          "reason": "ok",
+          "seen_versions": {
+            "L": "v20261204",
+            "R": "v20261204"
+          }
+        },
+        "seq": 3
+      }
+    ],
+    "attempts": [
+      {
+        "seq": 1,
+        "scenario_time": "2026-12-04T09:00:45+08:00",
+        "order_id": "VIS-L-01",
+        "board_id": "PB-2133",
+        "principal_id": "V-VIS-01",
+        "actor_id": "AID-01",
+        "session_id": "SES-AM-20261204",
+        "hinge": "HL",
+        "binding_id": "BND-VIS-L",
+        "engine_tick": 2,
+        "pedal_point": [
+          820.0000000000001,
+          9.999999999999943
+        ],
+        "terminal_xy": [
+          450.0,
+          170.0
+        ],
+        "checks": [
+          {
+            "gate": "calibration_binding_unique_current",
+            "ok": true,
+            "detail": "bound",
+            "reasons": []
+          },
+          {
+            "gate": "board_currently_used_by_principal",
+            "ok": true,
+            "detail": "holder=V-VIS-01 principal=V-VIS-01 in_use=True"
+          },
+          {
+            "gate": "proxy_control_allowed",
+            "ok": true,
+            "detail": "consent=True revoked_at=None"
+          },
+          {
+            "gate": "one_shot_permission_unused",
+            "ok": true,
+            "detail": "used=False"
+          },
+          {
+            "gate": "actual_terminal_view_and_click",
+            "ok": true,
+            "detail": "decision_authorized=True click_accepted=True"
+          }
+        ],
+        "executed": true,
+        "receipt_id": "RCP-0001-VIS-L-01",
+        "reason": null,
+        "primary_gate": null
+      },
+      {
+        "seq": 2,
+        "scenario_time": "2026-12-04T09:01:30+08:00",
+        "order_id": "VIS-R-01",
+        "board_id": "PB-2133",
+        "principal_id": "V-VIS-01",
+        "actor_id": "AID-01",
+        "session_id": "SES-AM-20261204",
+        "hinge": "HR",
+        "binding_id": "BND-VIS-R",
+        "engine_tick": 2,
+        "pedal_point": [
+          840.0000000000002,
+          517.5
+        ],
+        "terminal_xy": [
+          870.0,
+          350.0
+        ],
+        "checks": [
+          {
+            "gate": "calibration_binding_unique_current",
+            "ok": true,
+            "detail": "bound",
+            "reasons": []
+          },
+          {
+            "gate": "board_currently_used_by_principal",
+            "ok": true,
+            "detail": "holder=V-VIS-01 principal=V-VIS-01 in_use=True"
+          },
+          {
+            "gate": "proxy_control_allowed",
+            "ok": true,
+            "detail": "consent=True revoked_at=None"
+          },
+          {
+            "gate": "one_shot_permission_unused",
+            "ok": true,
+            "detail": "used=False"
+          },
+          {
+            "gate": "actual_terminal_view_and_click",
+            "ok": true,
+            "detail": "decision_authorized=True click_accepted=True"
+          }
+        ],
+        "executed": true,
+        "receipt_id": "RCP-0002-VIS-R-01",
+        "reason": null,
+        "primary_gate": null
+      },
+      {
+        "seq": 3,
+        "scenario_time": "2026-12-04T09:02:15+08:00",
+        "order_id": "NORM-L-01",
+        "board_id": "PB-2133",
+        "principal_id": "V-VIS-01",
+        "actor_id": "AID-01",
+        "session_id": "SES-AM-20261204",
+        "hinge": "HL",
+        "binding_id": "BND-NORM-L",
+        "engine_tick": 2,
+        "pedal_point": [
+          820.0000000000001,
+          9.999999999999943
+        ],
+        "terminal_xy": [
+          450.0,
+          170.0
+        ],
+        "checks": [
+          {
+            "gate": "calibration_binding_unique_current",
+            "ok": true,
+            "detail": "bound",
+            "reasons": []
+          },
+          {
+            "gate": "board_currently_used_by_principal",
+            "ok": true,
+            "detail": "holder=V-VIS-01 principal=V-VIS-01 in_use=True"
+          },
+          {
+            "gate": "proxy_control_allowed",
+            "ok": true,
+            "detail": "consent=True revoked_at=None"
+          },
+          {
+            "gate": "one_shot_permission_unused",
+            "ok": true,
+            "detail": "used=False"
+          },
+          {
+            "gate": "actual_terminal_view_and_click",
+            "ok": true,
+            "detail": "decision_authorized=True click_accepted=True"
+          }
+        ],
+        "executed": true,
+        "receipt_id": "RCP-0003-NORM-L-01",
+        "reason": null,
+        "primary_gate": null
+      },
+      {
+        "seq": 4,
+        "scenario_time": "2026-12-04T09:03:00+08:00",
+        "order_id": "VIS-L-01",
+        "board_id": "PB-2133",
+        "principal_id": "V-VIS-01",
+        "actor_id": "AID-01",
+        "session_id": "SES-AM-20261204",
+        "hinge": "HL",
+        "binding_id": "BND-VIS-L",
+        "engine_tick": 2,
+        "pedal_point": [
+          820.0000000000001,
+          9.999999999999943
+        ],
+        "terminal_xy": [
+          450.0,
+          170.0
+        ],
+        "checks": [
+          {
+            "gate": "calibration_binding_unique_current",
+            "ok": true,
+            "detail": "bound",
+            "reasons": []
+          },
+          {
+            "gate": "board_currently_used_by_principal",
+            "ok": true,
+            "detail": "holder=V-VIS-01 principal=V-VIS-01 in_use=True"
+          },
+          {
+            "gate": "proxy_control_allowed",
+            "ok": true,
+            "detail": "consent=True revoked_at=None"
+          },
+          {
+            "gate": "one_shot_permission_unused",
+            "ok": false,
+            "detail": "used=True"
+          },
+          {
+            "gate": "actual_terminal_view_and_click",
+            "ok": true,
+            "detail": "decision_authorized=True click_accepted=True"
+          }
+        ],
+        "executed": false,
+        "receipt_id": null,
+        "reason": "refused:one_shot_permission_unused",
+        "primary_gate": "one_shot_permission_unused"
+      },
+      {
+        "seq": 5,
+        "scenario_time": "2026-12-04T09:03:45+08:00",
+        "order_id": "KIDS-PRAC-01",
+        "board_id": "PB-KIDS-07",
+        "principal_id": "KIDS-G1",
+        "actor_id": "KIDS-SUP",
+        "session_id": "SES-KIDS-AM-20261204",
+        "hinge": "HL",
+        "binding_id": "NO-BINDING",
+        "engine_tick": 2,
+        "pedal_point": [],
+        "terminal_xy": [],
+        "checks": [
+          {
+            "gate": "calibration_binding_unique_current",
+            "ok": false,
+            "detail": "unproven",
+            "reasons": [
+              "no_valid_current_calibration_record"
+            ]
+          },
+          {
+            "gate": "board_currently_used_by_principal",
+            "ok": true,
+            "detail": "holder=KIDS-G1 principal=KIDS-G1 in_use=True"
+          },
+          {
+            "gate": "proxy_control_allowed",
+            "ok": true,
+            "detail": "consent=True revoked_at=None"
+          },
+          {
+            "gate": "one_shot_permission_unused",
+            "ok": true,
+            "detail": "used=False"
+          },
+          {
+            "gate": "actual_terminal_view_and_click",
+            "ok": false,
+            "detail": "decision_authorized=True click_accepted=False"
+          }
+        ],
+        "executed": false,
+        "receipt_id": null,
+        "reason": "refused:calibration_binding_unique_current,actual_terminal_view_and_click",
+        "primary_gate": "calibration_binding_unique_current"
+      },
+      {
+        "seq": 6,
+        "scenario_time": "2026-12-04T09:12:30+08:00",
+        "order_id": "OLD-LEFT-PENDING",
+        "board_id": "PB-2133",
+        "principal_id": "V-VIS-01",
+        "actor_id": "AID-01",
+        "session_id": "SES-AM-20261204",
+        "hinge": "HL",
+        "binding_id": "BND-VIS-L",
+        "engine_tick": 2,
+        "pedal_point": [
+          820.0000000000001,
+          9.999999999999943
+        ],
+        "terminal_xy": [
+          450.0,
+          170.0
+        ],
+        "checks": [
+          {
+            "gate": "calibration_binding_unique_current",
+            "ok": true,
+            "detail": "bound",
+            "reasons": []
+          },
+          {
+            "gate": "board_currently_used_by_principal",
+            "ok": false,
+            "detail": "holder=V-NEXT-02 principal=V-VIS-01 in_use=True"
+          },
+          {
+            "gate": "proxy_control_allowed",
+            "ok": true,
+            "detail": "consent=True revoked_at=None"
+          },
+          {
+            "gate": "one_shot_permission_unused",
+            "ok": true,
+            "detail": "used=False"
+          },
+          {
+            "gate": "actual_terminal_view_and_click",
+            "ok": true,
+            "detail": "decision_authorized=True click_accepted=True"
+          }
+        ],
+        "executed": false,
+        "receipt_id": null,
+        "reason": "refused:board_currently_used_by_principal",
+        "primary_gate": "board_currently_used_by_principal"
+      }
+    ]
+  },
+  "fulfillment_audit": {
+    "VIS-L-01": {
+      "fulfilled": true,
+      "receipt_id": "RCP-0001-VIS-L-01",
+      "receipt_time": "2026-12-04T09:00:45+08:00",
+      "engine_tick": 2,
+      "attempts": [
+        {
+          "seq": 1,
+          "time": "2026-12-04T09:00:45+08:00",
+          "executed": true,
+          "receipt_id": "RCP-0001-VIS-L-01",
+          "reason": null,
+          "primary_gate": null
+        },
+        {
+          "seq": 4,
+          "time": "2026-12-04T09:03:00+08:00",
+          "executed": false,
+          "receipt_id": null,
+          "reason": "refused:one_shot_permission_unused",
+          "primary_gate": "one_shot_permission_unused"
+        }
+      ]
+    },
+    "VIS-R-01": {
+      "fulfilled": true,
+      "receipt_id": "RCP-0002-VIS-R-01",
+      "receipt_time": "2026-12-04T09:01:30+08:00",
+      "engine_tick": 2,
+      "attempts": [
+        {
+          "seq": 2,
+          "time": "2026-12-04T09:01:30+08:00",
+          "executed": true,
+          "receipt_id": "RCP-0002-VIS-R-01",
+          "reason": null,
+          "primary_gate": null
+        }
+      ]
+    },
+    "NORM-L-01": {
+      "fulfilled": true,
+      "receipt_id": "RCP-0003-NORM-L-01",
+      "receipt_time": "2026-12-04T09:02:15+08:00",
+      "engine_tick": 2,
+      "attempts": [
+        {
+          "seq": 3,
+          "time": "2026-12-04T09:02:15+08:00",
+          "executed": true,
+          "receipt_id": "RCP-0003-NORM-L-01",
+          "reason": null,
+          "primary_gate": null
+        }
+      ]
+    },
+    "KIDS-PRAC-01": {
+      "fulfilled": false,
+      "receipt_id": null,
+      "receipt_time": null,
+      "engine_tick": null,
+      "attempts": [
+        {
+          "seq": 5,
+          "time": "2026-12-04T09:03:45+08:00",
+          "executed": false,
+          "receipt_id": null,
+          "reason": "refused:calibration_binding_unique_current,actual_terminal_view_and_click",
+          "primary_gate": "calibration_binding_unique_current"
+        }
+      ]
+    },
+    "OLD-LEFT-PENDING": {
+      "fulfilled": false,
+      "receipt_id": null,
+      "receipt_time": null,
+      "engine_tick": null,
+      "attempts": [
+        {
+          "seq": 6,
+          "time": "2026-12-04T09:12:30+08:00",
+          "executed": false,
+          "receipt_id": null,
+          "reason": "refused:board_currently_used_by_principal",
+          "primary_gate": "board_currently_used_by_principal"
+        }
+      ]
+    }
+  },
+  "operator_config": {
+    "board_id": "PB-2133",
+    "visitor_id": "V-VIS-01",
+    "screen_version": "v20261204",
+    "operator": "OP-01",
+    "outdir": "reports"
+  }
+}
